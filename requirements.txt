@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pandas
+googlesearch-python
+fpdf
+openai

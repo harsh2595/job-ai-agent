@@ -1,0 +1,23 @@
+Harsh Kashyap
+Roorkee, Uttarakhand, India
+Email: harshkashyap.hk996@gmail.com
+Phone: +91 9045347984
+GitHub: https://github.com/harsh2595
+LinkedIn: https://www.linkedin.com/in/harsh-kashyap-099213213
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the DevOps Engineer position at your organization. With hands-on experience in cloud infrastructure, automation, and CI/CD pipeline implementation, I am eager to contribute to building reliable and scalable systems.
+
+I have practical experience working with modern DevOps tools and cloud technologies including AWS, Terraform, Docker, Kubernetes, Jenkins, and GitHub Actions. In my recent role as a DevOps Engineer intern, I worked on deploying applications to AWS ECS clusters, creating infrastructure using Terraform, implementing CI/CD pipelines, and monitoring systems using CloudWatch alarms. 
+
+I have also worked on containerizing applications and improving deployment reliability through automation.
+My background includes building infrastructure as code, managing containerized applications, configuring monitoring and alerting systems, and improving deployment workflows. 
+
+I am passionate about automation, system reliability, and continuously improving development and deployment processes.
+I am particularly excited about the opportunity to work in a fast-paced environment where I can contribute to scalable infrastructure and efficient DevOps practices while continuing to expand my technical expertise.
+Thank you for your time and consideration. I would welcome the opportunity to discuss how my skills and enthusiasm for DevOps can contribute to your team.
+
+Sincerely,
+Harsh Kashyap
+

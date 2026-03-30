@@ -1,0 +1,25 @@
+ai-job-agent/
+│
+├── main.py
+├── config.py
+├── requirements.txt
+├── README.md
+│
+├── data/
+│   ├── companies.csv
+│   ├── leads.csv
+│
+├── resume/
+│   └── resume.txt
+│
+├── templates/
+│   └── email_template.txt
+│
+├── modules/
+│   ├── job_scraper.py
+│   ├── email_finder.py
+│   ├── ai_writer.py
+│   ├── email_sender.py
+│
+└── logs/
+    └── sent.log

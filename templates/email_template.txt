@@ -1,0 +1,11 @@
+Hi,
+
+I hope you are doing well.
+
+I am interested in DevOps Engineer opportunities at {company}.
+I have experience with AWS, Docker, Kubernetes and CI/CD pipelines.
+
+Please find my resume attached.
+
+Thanks
+Harsh Kashyap

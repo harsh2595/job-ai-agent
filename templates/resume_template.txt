@@ -1,0 +1,12 @@
+Customize the resume for the job description below
+and optimize it for ATS.
+
+Focus on DevOps skills such as:
+
+AWS
+Docker
+Terraform
+Kubernetes
+CI/CD
+Monitoring
+Linux
